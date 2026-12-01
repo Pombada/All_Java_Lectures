@@ -1,0 +1,23 @@
+Runtime error handling - Can recover from errors whenever it is possible.
+It's documentation must provide information about the cases when it isn't possible.
+Handles errors in the most appropriate place.
+
+Exceptions - An exception is a message that states that something went wrong
+- Alternative to return value.
+
+In java exceptions are Objects!
+so for example assume we have a method named foo1() that calls for foo2()
+if it fails it will report back that it didn't succeeded on calling foo2().
+
+int get(int index) throws ListException { (note that the class API has an exception type here)
+    if(list.isEmpty()) {
+        throw new ListException();
+    }
+
+these throws exception should be documented in the API and use the tag @throws
+
+Handling exceptions - we can use a try catch block where it would catch an exception when one of the try methods is executed a code
+is also executed.
+The handling can also just return it back to the user
+
+exceptions that pop from main: no one can catch it thus we can just see it.

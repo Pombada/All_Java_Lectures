@@ -1,0 +1,5 @@
+In order to detect bugs we run the program on many scenarios.
+In order to increase the number of scenarios we run automatic tests so we check if its value.
+in Java most programs use JUnit.
+Finding the errors is a skill that you get better with time.
+Checking an input will be used with the word "Assert"

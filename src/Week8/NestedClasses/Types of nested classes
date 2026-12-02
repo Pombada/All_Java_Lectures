@@ -1,0 +1,17 @@
+Those are classes that are defined in other classes and she becomes a member of its outer class
+it gives us another level of encapsulation. To the nested class we can make multiple types.
+Note that those classes can have all the possible visual definers (public,private,protected, default) And our normal classes can have
+only public or default.
+Why we would use nested classes?
+It is a way of logically grouping classes that are only used in one place where its useful to only one other class
+Also it contributes to readability.
+
+Two categories of nested classes:
+Inner classes (Non -static nested classes):
+1. Must create an instance of the enclosing class in order to create inner class instances.
+Can access all members of its enclosing instance
+
+2. Static Nested Classes:
+    An instance of static nested class belongs to the class and not to a specific outer class instance.
+    Don't have access to non static members of the enclosing class.
+    she can still access private members from the "motherclass" (I don't really know if such term exist i just made one up nigga)

@@ -1,0 +1,3 @@
+Builder Example - we can define components by size or say it will match a full screen,
+define color, theme, onClick that changes color.
+How could this be implemented
